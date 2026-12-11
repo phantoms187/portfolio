@@ -1,6 +1,6 @@
 # Dave's portfolio
 
-Personal portfolio site for Tripp. Built with Vite and React.
+Personal portfolio site for trip. Built with Vite and React.
 
 ## Run
 

@@ -9,7 +9,7 @@ export default function App() {
         <Projects />
       </main>
       <footer className="site-footer">
-        <p>Tripp</p>
+        <p>trip.</p>
       </footer>
     </div>
   );
