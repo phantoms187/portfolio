@@ -1,4 +1,4 @@
-# Tripp's portfolio
+# Dave's portfolio
 
 Personal portfolio site for Tripp. Built with Vite and React.
 
