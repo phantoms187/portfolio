@@ -1,0 +1,10 @@
+{
+  "rewrites": [
+    { "source": "/api/:path*", "destination": "/api/habit?path=:path*" },
+    { "source": "/__clerk", "destination": "/api/clerk" },
+    { "source": "/__clerk/:path*", "destination": "/api/clerk?path=:path*" },
+    { "source": "/habit", "destination": "/habit/index.html" },
+    { "source": "/habit/", "destination": "/habit/index.html" },
+    { "source": "/habit/:path*", "destination": "/habit/index.html" }
+  ]
+}
