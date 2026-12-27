@@ -20,7 +20,7 @@ export default function Contact() {
         <p className="contact-secondary">
           GitHub:{" "}
           <a href={site.github} target="_blank" rel="noreferrer">
-            github.com/{site.githubHandle}
+            {site.githubHandle}
           </a>
         </p>
         <p className="contact-secondary">
