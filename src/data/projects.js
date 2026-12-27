@@ -30,12 +30,13 @@ export const projects = [
     links: [
       {
         label: "Live demo",
-        href: "https://habit.dwdavis187.dev",
+        href: "https://habit.dwdavis187.dev/api/habit-demo",
       },
       {
         label: "Source",
         href: "https://github.com/phantoms187/habit",
       },
     ],
+    note: "Live demo signs you into a shared Habit demo account. Use a browser that is signed out of Habit.",
   },
 ];

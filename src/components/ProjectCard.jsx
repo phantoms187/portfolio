@@ -36,6 +36,7 @@ export default function ProjectCard({ project }) {
           </li>
         ))}
       </ul>
+      {project.note ? <p className="project-note">{project.note}</p> : null}
     </article>
   );
 }
