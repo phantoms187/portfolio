@@ -37,6 +37,5 @@ export const projects = [
         href: "https://github.com/phantoms187/habit",
       },
     ],
-    note: "Live demo signs you into a shared Habit demo account. Use a browser that is signed out of Habit.",
   },
 ];
