@@ -32,7 +32,7 @@ export default function Contact() {
         <p className="contact-secondary">
           LinkedIn:{" "}
           <a href={site.linkedin} target="_blank" rel="noreferrer">
-            linkedin.com/in/{site.linkedinHandle}
+            {site.linkedinHandle}
           </a>
         </p>
         <p className="contact-secondary">

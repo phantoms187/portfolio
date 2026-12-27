@@ -6,6 +6,8 @@ export const site = {
   phoneHref: "tel:+13213681453",
   github: "https://github.com/phantoms187",
   githubHandle: "phantoms187",
+  linkedinHandle: "david-davis-cs187",
+  linkedin: "https://www.linkedin.com/in/david-davis-cs187",
   website: "https://dwdavis187.dev",
   websiteLabel: "dwdavis187.dev",
   resumeHref: "/David_Davis_Resume.pdf",
