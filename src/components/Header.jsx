@@ -1,15 +1,31 @@
+import { site } from "../data/site.js";
+
+const links = [
+  { href: "#experience", label: "Experience" },
+  { href: "#work", label: "Work" },
+  { href: "#skills", label: "Skills" },
+  { href: "#education", label: "Education" },
+  { href: "#contact", label: "Contact" },
+];
+
 export default function Header() {
   return (
     <header className="site-header">
-      <p className="eyebrow">Portfolio</p>
-      <h1>Tripp</h1>
-      <p className="lede">
-        Personal projects, starting with Habit — a daily habit tracker with a
-        dashboard, schedule, and habits.
-      </p>
-      <nav className="site-nav" aria-label="Page">
-        <a href="#projects">Projects</a>
-      </nav>
+      <div className="site-header__inner">
+        <a className="brand" href="#top">
+          {site.name}
+        </a>
+        <nav className="site-nav" aria-label="Page">
+          {links.map((link) => (
+            <a key={link.href} href={link.href}>
+              {link.label}
+            </a>
+          ))}
+        </nav>
+        <a className="header-resume" href={site.resumeHref} download={site.resumeFileName}>
+          Resume
+        </a>
+      </div>
     </header>
   );
 }

@@ -1,6 +1,6 @@
-# Dave's portfolio
+# David W. Davis's portfolio
 
-Personal portfolio site for David Davis. Built with Vite and React.
+Personal portfolio site for David W. Davis. Built with Vite and React.
 
 ## Run
 
@@ -26,11 +26,15 @@ Colors and type live in CSS variables on `:root` in `src/index.css`:
 - Surface: `#1a2420`
 - Text: `#e8efe9`
 - Accent: `#3d8b6e`
-- Font: `system-ui, sans-serif`
+- Font: `"IBM Plex Sans", system-ui, sans-serif`
+
+## Page structure
+
+The homepage is a single scrolling page: hero, experience, selected work, skills, education, and contact. The resume PDF is served at `/David_Davis_Resume.pdf`.
 
 ## Featured project
 
-Habit is the first project card. It links to the GitHub repository and the live demo.
+Habit is the selected project from the resume. It links to the live demo and the GitHub repository.
 
 ## `/habit` on dwdavis187.dev
 

@@ -1,0 +1,37 @@
+import { site } from "../data/site.js";
+
+export default function Contact() {
+  return (
+    <section id="contact" className="section" aria-labelledby="contact-heading">
+      <div className="section-heading">
+        <h2 id="contact-heading">Contact</h2>
+        <p>Email, phone, GitHub, and the resume PDF.</p>
+      </div>
+      <div className="contact-panel">
+        <a className="contact-email" href={`mailto:${site.email}`}>
+          {site.email}
+        </a>
+        <p className="contact-secondary">
+          <a href={site.phoneHref}>{site.phone}</a>
+        </p>
+        <p className="contact-secondary">
+          GitHub:{" "}
+          <a href={site.github} target="_blank" rel="noreferrer">
+            github.com/{site.githubHandle}
+          </a>
+        </p>
+        <p className="contact-secondary">
+          Site:{" "}
+          <a href={site.website} target="_blank" rel="noreferrer">
+            {site.websiteLabel}
+          </a>
+        </p>
+        <p className="contact-secondary">
+          <a href={site.resumeHref} download={site.resumeFileName}>
+            Download resume
+          </a>
+        </p>
+      </div>
+    </section>
+  );
+}
