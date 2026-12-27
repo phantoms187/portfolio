@@ -136,6 +136,23 @@ a:focus-visible {
   border: 1px solid var(--border);
 }
 
+.nav-toggle {
+  display: none;
+}
+
+.nav-toggle__bars {
+  display: grid;
+  gap: 0.28rem;
+  width: 1.15rem;
+}
+
+.nav-toggle__bar {
+  display: block;
+  height: 2px;
+  border-radius: 999px;
+  background: currentColor;
+}
+
 .hero {
   padding: 4.5rem 0 1.5rem;
 }
@@ -519,10 +536,6 @@ h2 {
 }
 
 @media (max-width: 760px) {
-  html {
-    scroll-padding-top: 7.25rem;
-  }
-
   .page {
     width: min(1080px, calc(100% - 1.5rem));
   }
@@ -532,19 +545,58 @@ h2 {
   }
 
   .site-header__inner {
-    flex-wrap: wrap;
-    gap: 0.15rem 0.5rem;
-    padding: 0.35rem 0 0.45rem;
+    position: relative;
+    flex-wrap: nowrap;
+    gap: 0.5rem;
+  }
+
+  .nav-toggle {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 2.75rem;
+    min-height: 2.75rem;
+    margin-left: auto;
+    padding: 0.35rem;
+    border: 1px solid var(--border);
+    border-radius: 0.5rem;
+    background: transparent;
+    color: var(--text);
+    cursor: pointer;
+  }
+
+  .nav-toggle:hover,
+  .nav-toggle:focus-visible {
+    background: color-mix(in srgb, var(--accent) 16%, transparent);
   }
 
   .site-nav {
-    order: 3;
-    width: 100%;
+    display: none;
+    position: absolute;
+    top: calc(100% + 0.35rem);
+    left: 0;
+    right: 0;
+    z-index: 11;
+    flex-direction: column;
+    gap: 0.15rem;
     margin-left: 0;
+    padding: 0.45rem;
+    border: 1px solid var(--border);
+    border-radius: 0.75rem;
+    background: var(--surface);
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.38);
+  }
+
+  .site-nav--open {
+    display: flex;
+  }
+
+  .site-nav a {
+    width: 100%;
   }
 
   .header-resume {
-    margin-left: auto;
+    margin-left: 0;
   }
 
   .hero {
