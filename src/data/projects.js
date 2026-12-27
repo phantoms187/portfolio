@@ -30,7 +30,7 @@ export const projects = [
     links: [
       {
         label: "Live demo",
-        href: "https://habit-three-delta.vercel.app/",
+        href: "https://habit.dwdavis187.dev",
       },
       {
         label: "Source",
