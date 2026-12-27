@@ -5,10 +5,6 @@ export default function Experience() {
     <section id="experience" className="section" aria-labelledby="experience-heading">
       <div className="section-heading">
         <h2 id="experience-heading">Experience</h2>
-        <p>
-          Work history from the resume, with Alterra Mountain Company and Amazon
-          as the core software roles.
-        </p>
       </div>
       <ol className="experience-list">
         {experience.map((job) => (
