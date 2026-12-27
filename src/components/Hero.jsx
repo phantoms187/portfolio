@@ -4,14 +4,6 @@ export default function Hero() {
   return (
     <section id="top" className="hero" aria-labelledby="hero-heading">
       <div className="hero-intro">
-        <figure className="portrait-frame">
-          <img
-            src="/david-w-davis.jpg"
-            alt="David W. Davis"
-            width="1024"
-            height="736"
-          />
-        </figure>
         <div className="hero-copy">
           <p className="eyebrow">{site.title}</p>
           <h1 id="hero-heading">{site.name}</h1>
@@ -28,6 +20,14 @@ export default function Hero() {
             </a>
           </div>
         </div>
+        <figure className="portrait-frame">
+          <img
+            src="/david-w-davis.jpg"
+            alt="David W. Davis"
+            width="1024"
+            height="736"
+          />
+        </figure>
       </div>
     </section>
   );
