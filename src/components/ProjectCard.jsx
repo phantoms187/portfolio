@@ -8,7 +8,7 @@ export default function ProjectCard({ project }) {
       aria-labelledby={headingId}
     >
       {project.featured ? (
-        <p className="project-kicker">Featured project from the resume</p>
+        <p className="project-kicker">Featured project</p>
       ) : null}
       <h3 id={headingId}>{project.title}</h3>
       <p className="project-description">{project.description}</p>
